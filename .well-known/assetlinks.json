@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kendegner.myzoo",
+      "sha256_cert_fingerprints": ["95:A8:85:83:00:A4:DD:62:BA:73:17:D3:A5:B0:AA:9E:DC:93:C9:00:43:4D:DD:4A:A1:B1:1D:6A:47:8E:DC:EA"]
+    }
+  }
+]
